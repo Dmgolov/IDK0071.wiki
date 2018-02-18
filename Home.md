@@ -1,3 +1,3 @@
 Welcome to the IDK0071 wiki!
 
-Before using "au" commands you should type "npm install" in cmd.
+Before using "au" commands you should run nex command "npm install" in cmd.
