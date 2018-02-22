@@ -7,6 +7,5 @@ Our team:
 * Valentin Stennikov (Backend developer)
 * Dmitri Golovatš (Backend developer)
 
+Frontend project dependency:
 Before using "au" commands you should run next command "npm install" in cmd (in project folder).
-
-for working css module https://www.npmjs.com/package/aurelia-binding-loader (don't know how properly set up to work normally)
