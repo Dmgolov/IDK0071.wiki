@@ -1,9 +1,9 @@
 * Frontend tasks:
   * Game main page creation (Dmitri Golovatš)
-  * Create and send request to server to get game map
-  * Create canvas and depict game state on it
-  * Solve problem with using CSS file for different views
-  * Make lobby interface usavle and sending game creation requests to the server
+  * Create and send request to server to get game map (Imre Gretsi)
+  * Create canvas and depict game state on it (Imre Gretsi)
+  * Solve problem with using CSS file for different views (Imre Gretsi)
+  * Make lobby interface usable and sending game creation requests to the server (Imre Gretsi)
 * Backend tasks:
   * Create system on the server for requests handling and sending replies (Dmitri Golovatš/Valentin Stennikov)
   * Lobby system implementation (Valentin Stennikov)
