@@ -1,4 +1,4 @@
 Frontend:
 ---------
-21.02.2018 We have problem with aurelia css file.  
+21.02.2018 Problem with aurelia and different css files for every view (css is written to header on view load, but not unloaded on page leaving. So css styles are overriding each other and because of it view is not depicted correctlt).  
 22.02.2018 Problem with loading css files to html head and not unloading them was solved with replacing all css to one file and changing css classes name according to html files names in which css classes should work. Next step is to optimize html and css to avoid repetitions.
