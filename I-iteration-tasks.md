@@ -6,7 +6,7 @@
   * Make lobby interface usable and sending game creation requests to the server (Imre Gretsi) (5 points)
 * Backend tasks:
   * Create system on the server for requests handling and sending replies (Dmitri Golovatš/Valentin Stennikov) (8 points) (28.02.18)
-  * Lobby system implementation (Valentin Stennikov) (8 points) (28.02.18)
+  * Create ability to create, join and leave lobby (Valentin Stennikov) (8 points) (28.02.18)
   * Starting game session from lobby (Valentin Stennikov) (3 points) (28.02.18)
   * Creating nations with set parameters (Valentin Stennikov) (1 points) (28.02.18)
   * Implementation of people movement ona map (Dmitri Golovatš) (5 points) (28.02.18)
