@@ -13,9 +13,9 @@ imgret
 
 Backend:
 --------
-- 18.02.2018 Configured base for project backend. Created base classes for the following development.
-- 20.02.2018 Mostly implemented functionality for request handling
-- 21.02.2018 Created functionality for game lobbies (creating new lobby, connecting to and leaving lobby, starting game from lobby). Request handling system connected to lobby system
-- 24.02.2018 Partially connected backend and frontend. Some functions still require changes in how data is received/sent back
-- 25.02.2018 Mostly implemented game logic. Issue with proper map updating.
-- 27.02.2018 Fixed issue with nations people state on a map not corresponding to the list of its people.
+- 18.02.2018 Configured base for project backend. Created base classes for the following development. vasten
+- 20.02.2018 Mostly implemented functionality for request handling. vasten
+- 21.02.2018 Created functionality for game lobbies (creating new lobby, connecting to and leaving lobby, starting game from lobby). Request handling system connected to lobby system. vasten
+- 24.02.2018 Partially connected backend and frontend. Some functions still require changes in how data is received/sent back. vasten
+- 25.02.2018 Mostly implemented game logic. Issue with proper map updating. vasten
+- 27.02.2018 Fixed issue with nations people state on a map not corresponding to the list of its people. vasten
