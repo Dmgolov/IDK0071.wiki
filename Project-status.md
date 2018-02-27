@@ -10,8 +10,9 @@ imgret
 imgret  
 - 24.02.2018 On the ready state change (ready button click) data is sent to the server for further processing.  
 imgret  
-- 25.02.2018 Was made first version of game map. Problem is connect the cell (person) with the map for correct rendering.
-dmgolo 
+- 25.02.2018 Was made first version of the game map. Problem is connect the cell (person) with the map for correct rendering.  
+dmgolo
+
 Backend:
 --------
 - 18.02.2018 Configured base for project backend. Created base classes for the following development.  
