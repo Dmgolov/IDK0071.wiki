@@ -13,3 +13,4 @@ Backend:
 - 21.02.2018 Created functionality for game lobbies (creating new lobby, connecting to and leaving lobby, starting game from lobby). Request handling system connected to lobby system
 - 24.02.2018 Partially connected backend and frontend. Some functions still require changes in how data is received/sent back
 - 25.02.2018 Mostly implemented game logic. Issue with proper map updating.
+- 27.02.2018 Fixed issue with nations people state on a map not corresponding to the list of its people.
