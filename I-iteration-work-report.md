@@ -9,10 +9,10 @@
   - Created home and lobby pages.
   - Game map visualisation in frontend.
   - Game logic in backend.
-  - Frontend project setup
+  - Frontend project setup.
 
 - Valentin Stennikov:
   - Lobby system in backend.
   - System for handling incoming requests and sending responces to client.
   - Game logic in backend.
-  - Backend project setup
+  - Backend project setup.
