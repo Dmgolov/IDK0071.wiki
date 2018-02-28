@@ -29,4 +29,5 @@ vasten
 vasten
 - 27.02.2018 Fixed issue with nations people state on a map not corresponding to the list of its people.  
 vasten
-- 28.02.2018 Have a problems with person moving on game map. Partially implement person move.
+- 28.02.2018 Have a problems with person moving on game map. Partially implement person move.  
+dmgolo
