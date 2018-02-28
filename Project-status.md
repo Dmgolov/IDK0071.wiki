@@ -11,6 +11,8 @@ imgret
 - 24.02.2018 On the ready state change (ready button click) data is sent to the server for further processing.  
 imgret  
 - 25.02.2018 Was made first version of the game map. Problem is connect the cell (person) with the map for correct rendering.  
+dmgolo  
+- 28.02.2018 Optimaze lobby and game js. Fixed problem with game map display.  
 dmgolo
 
 Backend:
@@ -27,3 +29,4 @@ vasten
 vasten
 - 27.02.2018 Fixed issue with nations people state on a map not corresponding to the list of its people.  
 vasten
+- 28.02.2018 Have a problems with person moving on game map. Partially implement person move.
