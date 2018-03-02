@@ -31,3 +31,5 @@ vasten
 vasten
 - 28.02.2018 Have a problems with person moving on game map. Partially implement person move.  
 dmgolo
+- 02.03.2018 Added ability to set and change game mode. Added ability to act to person  
+vasten
