@@ -13,7 +13,13 @@ imgret
 - 25.02.2018 Was made first version of the game map. Problem is connect the cell (person) with the map for correct rendering.  
 dmgolo  
 - 28.02.2018 Optimaze lobby and game js. Fixed problem with game map display.  
-dmgolo
+dmgolo  
+- 03.03.2018
+  - On the main page (menu page) "create lobby" button is working (before clicking it need to input player name) and sending request to the server for lobby creation, after that player is redirected to the lobby page.
+  - After entering lobby page player must choose game mode, which will be locked after clicking appropriate button and then will be depicted other game options for nation and players list.
+  - On "ready" button click this button will be locked and will be sent request to the server for changing player state to 'ready'.
+  - When every player's state will be changed to 'ready' server will start creating game and during this time all players will be redirected to game page.  
+imgret  
 
 Backend:
 --------
