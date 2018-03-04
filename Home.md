@@ -14,4 +14,7 @@ Our team:
 * Dmitri Golovatš (Frontend/Backend developer)
 
 Frontend project dependency:
-Before using "au" commands you should run next command "npm install" in cmd (in project folder).
+Before using "au" commands you should run next command "npm install" in cmd (in project folder).  
+
+md files editing rules:  
+https://guides.github.com/features/mastering-markdown/
