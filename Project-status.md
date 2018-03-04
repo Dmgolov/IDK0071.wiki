@@ -49,3 +49,12 @@ Backend:
 - 02.03.2018 (**vasten**)
   - Added ability to set and change game mode.
   - Implemented ability to act to person.
+- 03.03.2018 (**vasten**)
+  - Tested game process in backend.
+  - Issue with threads deadlocking (reason is known, solution required).
+- 04.03.2018 (**vasten**)
+  - Resolved threads deadlock.
+  - Implemented response to map update request from client.
+  - Connected frontend with backend.
+  - Fixed several bugs, resulting in different exceptions.
+  - Fixed issue with nations thinking they have more people than they actually have (as a result, better optimization).
