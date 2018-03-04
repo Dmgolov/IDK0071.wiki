@@ -27,19 +27,25 @@ Frontend:
   
 Backend:
 --------
-- 18.02.2018 Configured base for project backend. Created base classes for the following development.  
-vasten
-- 20.02.2018 Mostly implemented functionality for request handling.  
-vasten
-- 21.02.2018 Created functionality for game lobbies (creating new lobby, connecting to and leaving lobby, starting game from lobby). Request handling system connected to lobby system.  
-vasten
-- 24.02.2018 Partially connected backend and frontend. Some functions still require changes in how data is received/sent back.  
-vasten
-- 25.02.2018 Mostly implemented game logic. Issue with proper map updating.  
-vasten
-- 27.02.2018 Fixed issue with nations people state on a map not corresponding to the list of its people.  
-vasten
-- 28.02.2018 Have a problems with person moving on game map. Partially implement person move.  
-dmgolo
-- 02.03.2018 Added ability to set and change game mode. Implemented ability to act to person  
-vasten
+- 18.02.2018 (**vasten**)
+  - Configured base for project backend.
+  - Created base classes for the following development.
+- 20.02.2018 (**vasten**)
+  - Mostly implemented functionality for request handling.
+- 21.02.2018 (**vasten**)
+  - Created functionality for game lobbies (creating new lobby, connecting to and leaving lobby, starting game from lobby).
+  - Request handling system connected to lobby system.
+- 24.02.2018 (**vasten**)
+  - Partially connected backend and frontend.
+  - Some functions still require changes in how data is received/sent back.
+- 25.02.2018 (**vasten**)
+  - Mostly implemented game logic.
+  - Issue with proper map updating.
+- 27.02.2018 (**vasten**)
+  - Fixed issue with nations people state on a map not corresponding to the list of its people.
+- 28.02.2018 (**dmgolo**)
+  - Have a problems with person moving on game map.
+  - Partially implement person move.
+- 02.03.2018 (**vasten**)
+  - Added ability to set and change game mode.
+  - Implemented ability to act to person.
