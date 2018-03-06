@@ -24,6 +24,12 @@ Frontend:
   - After entering lobby page player must choose game mode, which will be locked after clicking appropriate button and then will be depicted other game options for nation and players list.
   - On "ready" button click this button will be locked and will be sent request to the server for changing player state to 'ready'.
   - When every player's state will be changed to 'ready' server will start creating game and during this time all players will be redirected to game page.
+- 04.03.2018 (**imgret**)
+  - Light code optimization in lobby.js (deleted all thing connected with unused readyColor variable).
+  - Before requesting map update info will be called method for getting initial map and drawing it.
+  - Fixed problem with incorrect amount of turns, wich was caused with setting 0 value in stepCounter every turn.
+- 05.03.2018 (**imgret**)
+  - All map initialization methods were moved into setMap() method (into fetch response processing body) for avoiding situations when map sizes are not initialized.
 - 06.03.2018 (**imgret**)
   - Calling for map updated was reconstructed for making recursive calls to the function, which is doing with map updates.
   
