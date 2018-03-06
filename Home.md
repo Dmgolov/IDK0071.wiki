@@ -13,6 +13,8 @@ Our team:
 * Valentin Stennikov (Backend developer)
 * Dmitri Golovatš (Frontend/Backend developer)
 
+We using Discord fow cumminication and share our progress. Also for a write code on the same time we using teletype (Atom) and make streams on youtuve channel.
+
 Frontend project dependency:
 Before using "au" commands you should run next command "npm install" in cmd (in project folder).  
 
