@@ -66,3 +66,5 @@ Backend:
   - Connected frontend with backend.
   - Fixed several bugs, resulting in different exceptions.
   - Fixed issue with nations thinking they have more people than they actually have (as a result, better optimization).
+- 06.03.2018 (**dmgolo**)  
+  - Fixed problem with display on map from server. 
