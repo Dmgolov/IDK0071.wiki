@@ -24,6 +24,8 @@ Frontend:
   - After entering lobby page player must choose game mode, which will be locked after clicking appropriate button and then will be depicted other game options for nation and players list.
   - On "ready" button click this button will be locked and will be sent request to the server for changing player state to 'ready'.
   - When every player's state will be changed to 'ready' server will start creating game and during this time all players will be redirected to game page.
+- 06.03.2018 (**imgret**)
+  - Calling for map updated was reconstructed for making recursive calls to the function, which is doing with map updates.
   
 Backend:
 --------
