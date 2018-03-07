@@ -47,8 +47,10 @@ Backend:
   - Partially connected backend and frontend.
   - Some functions still require changes in how data is received/sent back.
 - 25.02.2018 (**vasten**)
-  - Mostly implemented game logic.
   - Issue with proper map updating.
+- 25.02.2018 (**dmgolo**)
+  - Create game logic.
+  - Mostly implemented game logic.
 - 27.02.2018 (**vasten**)
   - Fixed issue with nations people state on a map not corresponding to the list of its people.
 - 28.02.2018 (**dmgolo**)
