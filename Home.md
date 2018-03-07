@@ -1,10 +1,10 @@
-Welcome to the IDK0071 wiki! (Cellular ruler) 
+Welcome to the IDK0071 wiki! (NotEmpire) 
 
 Project by DIV team.
 
 Introduction: 
 ------------- 
-The Empires game is based on 'cellular automaton' idea. In this game you can create your Empire and conquer the land. The world is made up of cells through which people can move and capturing cells. You will see a simulation of the evolution of your own empire. You can fight with other players and create you map template for a comfortable game.
+The NotEmpire game is based on 'cellular automaton' idea. In this game you can create your NotEmpire and conquer the land. The world is made up of cells through which people can move and capturing cells. You will see a simulation of the evolution of your own empire. You can fight with other players and create you map template for a comfortable game.
 
 
 Our team:
