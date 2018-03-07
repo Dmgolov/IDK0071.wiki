@@ -30,6 +30,8 @@ Frontend:
   - Fixed problem with incorrect amount of turns, wich was caused with setting 0 value in stepCounter every turn.
 - 05.03.2018 (**imgret**)
   - All map initialization methods were moved into setMap() method (into fetch response processing body) for avoiding situations when map sizes are not initialized.
+- 05.03.2018 (**dmgolo**)
+  - Implemented map for game and optimaze setMap() and updateMap() method.
 - 06.03.2018 (**imgret**)
   - Calling for map updated was reconstructed for making recursive calls to the function, which is doing with map updates.
   
@@ -38,6 +40,8 @@ Backend:
 - 18.02.2018 (**vasten**)
   - Configured base for project backend.
   - Created base classes for the following development.
+- 20.02.2018 (**dmgolo**)
+  - Started create game logic.
 - 20.02.2018 (**vasten**)
   - Mostly implemented functionality for request handling.
 - 21.02.2018 (**vasten**)
