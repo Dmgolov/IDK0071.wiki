@@ -34,6 +34,9 @@ Frontend:
   - Implemented map for game and optimaze setMap() and updateMap() method.
 - 06.03.2018 (**imgret**)
   - Calling for map updated was reconstructed for making recursive calls to the function, which is doing with map updates.
+- 10.03.2018 (**dmgolo**)
+  - Add page to upload map template.
+  - Started work on upload map service.
   
 Backend:
 --------
@@ -73,4 +76,7 @@ Backend:
   - Fixed several bugs, resulting in different exceptions.
   - Fixed issue with nations thinking they have more people than they actually have (as a result, better optimization).
 - 06.03.2018 (**dmgolo**)  
-  - Fixed problem with display on map from server. 
+  - Fixed problem with display on map from server.  
+- 10.03.2018 (**dmgolo**)  
+  - Started work on image converter for game.
+  - Problem with converting RGB to HEX
