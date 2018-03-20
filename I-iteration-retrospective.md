@@ -1,24 +1,24 @@
-Что прошло хорошо  
+What went well 
 ------------------
-- Распределение задач оказалось подходящим для всех (Все довольны своими ролями)
-- План задач для первой итерации был перевыполнен
-- Не было проблем связойной с коммуникацией между членами команды
-- Изучение новых технологий заняло меньше времени, чем планировалось
-- Решение проблем появлявшихся в ходе разроботки проекта не занимало много времени  
+- Task division was good and everyone is fine with their role
+- Plan for first iteration was overdone
+- There was no problem with team  communication
+- Learning new technologies took less time than was thought
+- Fixing issues and solving problems didn't take too much time
 
-Что может быть улучшено
+What could be better
 -----------------------
-- План на последуюшие итерации следовало бы переработать, учитывая объём работы сделаной за первую итерацию
-- Следует загружать только рабочий код
-- Слудует уделить больше времени исправлению багов
-- Уделять больше времени подготовки к презентации проекта
-- Уделять больше времени продомыванию концепции игры и документировать ёё  
+- Plan for next iterations could be made better
+- Code, uploaded to master branch, should be more thoroughly checked for bugs
+- More time should be spend on finding bugs
+- Preparation for presentations could be done better
+- Game concept could be more detailed and better thought through 
 
-Новые задачи
+What will be done
 ------------
-- Было бы неплохо заняться вопрос установки сервера
-- Пересраспределиние задач для последующих итераций
-- По ходу работы составлять отдельные задачи по исправлению ошибок
-- Организовать собрание и проработь более детально концепцию игры
-- Создать потяное описание игры и её целей
-- Переработь дизайн интерфейса
+- Find server and test how does project run outside of development enviroment
+- Better plan and task division for next iteration
+- Make special tasks for bug fixing as new issues appear
+- Spend more time on thinking through different game aspects
+- Put detailed game concept in writing
+- Spend more time to user interface
