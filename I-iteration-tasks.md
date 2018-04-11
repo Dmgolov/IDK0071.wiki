@@ -14,4 +14,3 @@
   * Determening winner in a session (Valentin Stennikov) (1 points) (07.03.18)
   * Time limit for a game session (Dmitri Golovatš) (1/2 points) (07.03.18)
   * Person reproduction (Dmitri Golovatš) (1 points) (28.02.18)
-  * Single player (100 points)
