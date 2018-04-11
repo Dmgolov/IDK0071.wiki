@@ -16,7 +16,7 @@ Backend:
 * Save maps (map name, username, file name, upload time, bytes array) into database
 * Send nation statistics (attributes info and nation population) to frontend
 * Send informative error log, if user send invalid input values on sign in and sign up  
-* Control users input for registaion and login (special symbols, lenght, is duplicate)
+* Control users input for registration and login (special symbols, lenght, is duplicate)
 * Change autorization system for using spring security
 * Place application on the external server (using AWS)
-* 
+* Save match results and statistics
