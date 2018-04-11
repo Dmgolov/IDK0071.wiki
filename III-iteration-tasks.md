@@ -9,6 +9,7 @@ Frontend:
 * Add automatic user log out if token, which is saved in browser, is not matching with tokens, which are saved on server (3)
 * Add maps sorting by user, who added this map, on browse map page (3)
 * Show nation statistics (attributes info and nation population) on game page (5)
+* Solve security problem with XSS injection
 Backend:
 --------
 * Game balancing (adapt characteristics' multipliers values) (13)
