@@ -18,7 +18,7 @@ Backend:
 * Save maps (map name, username, file name, upload time, bytes array) into database (3) (+) (12.05.18)
 * Send nation statistics (attributes info and nation population) to frontend (5) (+) (12.05.18)
 * Send informative error log, if user send invalid input values on sign in and sign up (2)  (+) (13.05.18)
-* Control users input for registration and login (special symbols, length, is duplicate) (1)
+* Control users input for registration and login (special symbols, length, is duplicate) (1) (+) (13.05.18)
 * Change authorization system for using spring security (13)
 * Place application on the external server (using AWS) (5)
 * Save match results and statistics (1) (+) (12.05.18)
