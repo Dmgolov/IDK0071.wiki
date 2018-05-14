@@ -1,7 +1,7 @@
 Frontend:
 --------
-* Adapt design for Firefox browser (8)
-* Add to lobby page opportunity of setting initial game options (iterations number, map, max players number, playmode, nation points) before lobby creation on the server (8)
+* Adapt design for Firefox browser (8) (-)
+* Add to lobby page opportunity of setting initial game options (iterations number, map, max players number, playmode, nation points) before lobby creation on the server (8) (+) (14.05.18)  
 * Change browse map page for showing map using canvas with adaptive size like on game page instead of using image element with constant size (5)
 * Show on map upload page information about sending map to server, and information about map itself, and possibility to add map name, which will be saved in database with map image (5)
 * Add messages about registration status and invalid input values on sign up page (2) (+) (14.05.18)  
