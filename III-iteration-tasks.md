@@ -7,7 +7,7 @@ Frontend:
 * Add messages about registration status and invalid input values on sign up page (2) (+) (14.05.18)  
 * Add messages about invalid input values on sign in page (2) (+) (14.05.18)  
 * Add automatic user log out if token, which is saved in browser, is not matching with tokens, which are saved on server (2) (+) (14.05.18)  
-* Add maps sorting by user, who added this map, on browse map page (3)
+* Add maps sorting by user, who added this map, on browse map page (3) (+) (15.05.18)  
 * Show nation statistics (attributes info and nation population) on game page (3) (+) (15.05.18)  
 * Solve security problem with XSS injection (2) (+) (14.05.18)  
 
