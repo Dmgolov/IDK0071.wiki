@@ -10,6 +10,7 @@ Frontend:
 * Add maps sorting by user, who added this map, on browse map page (3) (+) (15.05.18)  
 * Show nation statistics (attributes info and nation population) on game page (3) (+) (15.05.18)  
 * Solve security problem with XSS injection (2) (+) (14.05.18)  
+* Add return to menu button on game page after game is finished (1) (+) (15.05.18)
 
 Backend:
 --------
