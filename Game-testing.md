@@ -1,5 +1,3 @@
-
-Respondents were pleased to install application and answer questions about it. 
 We have got 24 answers. The following results were obtained:
 
 ![CellpiresQ1](https://drive.google.com/uc?id=137jvQT8nwuWZCLHu5DSsHtIjyXgsSryY)
