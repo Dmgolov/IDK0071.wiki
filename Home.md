@@ -20,3 +20,5 @@ Before using "au" commands you should run next command "npm install" in cmd (in 
 
 md files editing rules:  
 https://guides.github.com/features/mastering-markdown/
+
+Game review:
