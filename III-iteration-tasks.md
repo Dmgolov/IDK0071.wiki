@@ -22,4 +22,4 @@ Backend:
 * Change authorization system for using spring security (13) (+) (14.05.18)
 * Place application on the external server (using AWS) (5) (+) (14.05.18)
 * Save match results and statistics (1) (+) (12.05.18)
-* Sort map by user, who added this map (3)
+* Sort map by user, who added this map (3) (+) (14.05.18)
