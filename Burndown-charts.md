@@ -7,4 +7,4 @@
 ![Second iteration fill burndown chart](https://raw.githubusercontent.com/Dmgolov/IDK0071/master/Charts/2nd_Iteration_full_Burndown_Chart.png.png)  
 
 * III Iteration burndown chart (full)  
-![Second iteration fill burndown chart](https://github.com/Dmgolov/IDK0071/blob/master/Charts/III_Iteration_burndown_chart.png) 
+![Second iteration fill burndown chart](https://github.com/Dmgolov/IDK0071/blob/master/Charts/III_Iteration_burndownchart.png) 
