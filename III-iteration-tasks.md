@@ -14,7 +14,7 @@ Frontend:
 
 Backend:
 --------
-* Game balancing (adapt characteristics' multipliers values) (13)
+* Game balancing (adapt characteristics' multipliers values) (13) (+) (14.05.18)  
 * Adapt authorization system for using JWT tokens (3) (+) (12.05.18)
 * Save maps (map name, username, file name, upload time, bytes array) into database (3) (+) (12.05.18)
 * Send nation statistics (attributes info and nation population) to frontend (5) (+) (12.05.18)
