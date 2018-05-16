@@ -23,3 +23,4 @@ https://guides.github.com/features/mastering-markdown/
 
 Game review:
 ------------
+![Main Page](https://drive.google.com/uc?id=1ewec6QEA2VjDqfjlJkSPWxd3ooZ-1WcF)
