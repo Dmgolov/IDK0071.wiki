@@ -18,5 +18,13 @@ Based on the results of this question, we can say that almost all people know wh
 
 18 of 21 peoples (rate 4 and 5) would recommend Cellpires to a friend or colleague.
 
-
-
+Also users found bugs and and offered their options for improving the game.
+1. Shortly describe how characteristics are used for, their game impact
+2. Specify the limits for iterations and maximum players number for game to work right
+3. Players customization in options like changing player name, colour of the forces
+4. It would be better to add instructions to the game
+5. Add background music
+6. Add alliance system 
+7. Add sounds of victory or lose 
+8. Share game results with other
+9. More maps
