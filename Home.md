@@ -24,7 +24,7 @@ https://guides.github.com/features/mastering-markdown/
 Game review:
 ------------
 Cellpires is a competitive game in which players create their own nation with the characteristics necessary for them.
-Users are given the opportunity to fully customize the game to their preferences. The course of the game is influenced by a variety of parameters, such as the terrain on which the character is located before the net luck of the player. ("Number of iterations", "Characteristics points", "Player map", "Game mode") . 
+Users are given the opportunity to fully customize the game to their preferences. The course of the game is influenced by a variety of parameters, such as the terrain on which the character is located before the net luck of the player. Гыукы ("Number of iterations", "Characteristics points", "Player map", "Game mode") . 
 
 * Here main page, where users can signIn or signUp: 
 ![Main Page](https://drive.google.com/uc?id=1ewec6QEA2VjDqfjlJkSPWxd3ooZ-1WcF)
@@ -32,5 +32,17 @@ Users are given the opportunity to fully customize the game to their preferences
 * After signIn user can see main menu page: 
 ![Main menu page](https://drive.google.com/uc?id=1CyXX6QRT8h9y2UZ97VM4lomOximl7khe)
 On this page user can select "Create lobby", "Connect to lobby", "Browse map templates", "Upload map template", "Sign Out".
+
+* Browse map templates:
+![Browse map](https://drive.google.com/uc?id=1SRTgIGoCUyGoEBqV8nvmakdT3h235EkU)
+
+* Upload map template:
+![Browse map](https://drive.google.com/uc?id=1SRTgIGoCUyGoEBqV8nvmakdT3h235EkU)
+
+* Game lobby:
+![Game lobby](https://drive.google.com/uc?id=1Kvhfmm1IcXl8JWlvl9-k4cEjeV2EsdxP)
+
+* Game page:
+![Game process](https://drive.google.com/uc?id=1N0-slIjgbuYRgIem9iRfeJsqtgqedUxB)
 
 
