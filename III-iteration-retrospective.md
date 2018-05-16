@@ -6,6 +6,7 @@ What went well
 - We have solved security problem with XSS injection
 - Authorization system was adaped for using JWT tokens
 - Design was adapted for Firefox browser
+- Game on the server AWS
 
 What could be better
 -----------------------
